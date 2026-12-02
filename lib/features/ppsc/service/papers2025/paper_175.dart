@@ -38,11 +38,11 @@ const PaperTest paper175 = PaperTest(
     MockQuestion(
       id: 'p175-3',
       subject: MockSubject.generalKnowledge,
-      question: 'Which batsman has scored the greatest number of ODI centuries for Pakistan?',
+      question: 'Who was the first Pakistani batsman to score 20 ODI centuries?',
       options: ['Inzamam Ul Haq', 'Muhammad Yousaf', 'Babar Azam', 'Saeed Anwar'],
       correctIndex: 3,
       topic: 'Sports',
-      explanation: 'Saeed Anwar scored 20 ODI centuries for Pakistan; Babar Azam has since also reached 20, so 20 is now the joint-highest total for Pakistan, and Saeed Anwar was the sole leader at the time of this paper.',
+      explanation: 'Saeed Anwar was the first Pakistani to reach 20 ODI centuries. Babar Azam equalled that total with his 20th ODI century, 102 not out against Sri Lanka at Rawalpindi on 14 November 2025, in 136 innings against Anwar\'s 244 — so the two now share the Pakistan record at 20 each.',
     ),
     MockQuestion(
       id: 'p175-4',
@@ -185,9 +185,9 @@ const PaperTest paper175 = PaperTest(
       subject: MockSubject.pakistanStudies,
       question: 'Pakistan is the ___ largest sugar producer in the world.',
       options: ['5th', '7th', '10th', 'None of these'],
-      correctIndex: 0,
+      correctIndex: 1,
       topic: 'Economy',
-      explanation: 'Pakistan was ranked 5th in global sugar production on 2023 figures (FAOSTAT); USDA figures for 2024 placed it 7th.',
+      explanation: 'Pakistan is now ranked 7th in the world for sugar production — about 6.9 million tonnes in 2024, behind Brazil, India, the EU, China, Thailand and the USA. The older 5th-place figure was on 2023 FAOSTAT figures. (Note: Pakistan is 5th for sugarcane production — a different ranking.)',
     ),
     MockQuestion(
       id: 'p175-20',
@@ -701,6 +701,7 @@ const PaperTest paper175 = PaperTest(
     ),
   ],
   latestUpdates: [
+    'Latest update (November 2025): Babar Azam equalled Saeed Anwar\'s Pakistan record of 20 ODI centuries.',
     'Latest update (late October 2026): Dr Tedros Adhanom Ghebreyesus is still the Director-General of the WHO.',
     'Latest update (late October 2026): Lai Ching-te (William Lai) is now the President of Taiwan; Tsai Ing-wen served from 2016 to 2024.',
   ],
