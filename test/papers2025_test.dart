@@ -53,8 +53,8 @@ void main() {
       }
     });
 
-    test('latest-update notes total 30', () {
-      expect(papers2025TotalLatestUpdates, 30);
+    test('latest-update notes total 31', () {
+      expect(papers2025TotalLatestUpdates, 31);
     });
 
     test('incomplete papers carry only their readable questions', () {

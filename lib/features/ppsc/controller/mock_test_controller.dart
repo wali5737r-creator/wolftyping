@@ -398,7 +398,10 @@ class MockTestController extends GetxController {
     // The shuffle is seeded per run ([_shuffleSeed]) so a mid-test
     // draft can reproduce this exact order on resume; the randomness
     // itself is unchanged, just reproducible.
-    _shuffleSeed = Random().nextInt(1 << 32);
+    // Keep 2^32 as a literal: on Flutter Web, `1 << 32` evaluates to 0
+    // (32-bit shift semantics), which made Random.nextInt throw and left
+    // every Start button apparently dead in the browser.
+    _shuffleSeed = Random().nextInt(4294967296);
     final Random random = Random(_shuffleSeed);
     final List<MockQuestion> sessionQuestions = <MockQuestion>[
       for (final MockQuestion q in questions) q.withShuffledOptions(random),

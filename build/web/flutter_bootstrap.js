@@ -50,7 +50,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 // normal flow (the app is never overlaid by the ads).
 _flutter.loader.load({
   serviceWorkerSettings: {
-    serviceWorkerVersion: "531702504" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
+    serviceWorkerVersion: "2456834084" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */
   },
   config: {
     hostElement: document.querySelector('#wt-app')
